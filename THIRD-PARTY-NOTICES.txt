@@ -1,0 +1,20 @@
+THIRD-PARTY SOFTWARE NOTICES AND INFORMATION
+
+CodeBrix.WebcamV2 lists webcams and delivers their live video frames, together
+with the sound of their microphones. CodeBrix.WebcamV2 does not incorporate any
+third-party source code into its own assemblies, and its packages contain no
+native binaries. It calls the camera interfaces of the operating system it runs
+on, and on Linux also the system's TurboJPEG library if that is installed.
+
+Jeremy Ellis and contributors license the CodeBrix.WebcamV2 project
+to you under the terms set forth in the LICENSE file, which is located at
+the root of this repository.
+
+If you have any questions about any third-party code or services referenced
+here, or if you believe that any third-party code has been included in
+CodeBrix.WebcamV2 in error, please open a new issue at:
+https://github.com/ellisnet/CodeBrix.WebcamV2/issues
+
+================================================================================
+
+END OF THIRD-PARTY SOFTWARE NOTICES AND INFORMATION

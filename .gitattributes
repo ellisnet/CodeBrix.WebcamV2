@@ -1,0 +1,12 @@
+# LF on every platform, whatever core.autocrlf says on the machine that checks out.
+* text=auto eol=lf
+
+# Never touched by newline translation.
+*.png   binary
+*.jpg   binary
+*.ico   binary
+*.nupkg binary
+*.zip   binary
+*.gz    binary
+*.opus  binary
+*.webm  binary

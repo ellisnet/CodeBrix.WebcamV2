@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\CodeBrix.WebcamV2\CodeBrix.WebcamV2.csproj" />
+  </ItemGroup>
+
+  <!-- The parts of the Android package that do not need Android. -->
+  <ItemGroup>
+    <Compile Include="..\..\src\CodeBrix.WebcamV2.Android\Internal\Camera2Colors.cs" Link="Android\Linked\Camera2Colors.cs" />
+    <Compile Include="..\..\src\CodeBrix.WebcamV2.Android\Internal\Camera2FrameRates.cs" Link="Android\Linked\Camera2FrameRates.cs" />
+    <Compile Include="..\..\src\CodeBrix.WebcamV2.Android\Internal\Camera2Naming.cs" Link="Android\Linked\Camera2Naming.cs" />
+    <Compile Include="..\..\src\CodeBrix.WebcamV2.Android\Internal\Camera2Zoom.cs" Link="Android\Linked\Camera2Zoom.cs" />
+    <Compile Include="..\..\src\CodeBrix.WebcamV2.Android\Internal\FlexibleYuvConverter.cs" Link="Android\Linked\FlexibleYuvConverter.cs" />
+    <Compile Include="..\..\src\CodeBrix.WebcamV2.Android\Internal\YuvPlane.cs" Link="Android\Linked\YuvPlane.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="4.0.2">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="xunit.v3" Version="4.0.4" />
+    <PackageReference Include="SilverAssertions.ApacheLicenseForever" Version="1.0.335.145" />
+  </ItemGroup>
+
+</Project>

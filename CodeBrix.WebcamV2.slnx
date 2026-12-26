@@ -1,0 +1,20 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+    <File Path="AGENT-README.txt" />
+    <File Path="EXTRAS-README.txt" />
+    <File Path="global.json" />
+    <File Path="icon-codebrix-128.png" />
+    <File Path="LICENSE" />
+    <File Path="MAINTAINER-README.txt" />
+    <File Path="README-INDEX.txt" />
+    <File Path="README.md" />
+    <File Path="THIRD-PARTY-NOTICES.txt" />
+  </Folder>
+  <Folder Name="/Tests/">
+    <Project Path="tests/CodeBrix.WebcamV2.Tests/CodeBrix.WebcamV2.Tests.csproj" />
+    <Project Path="tests/CodeBrix.WebcamV2.Audio.Tests/CodeBrix.WebcamV2.Audio.Tests.csproj" />
+  </Folder>
+  <Project Path="src/CodeBrix.WebcamV2/CodeBrix.WebcamV2.csproj" />
+  <Project Path="src/CodeBrix.WebcamV2.Audio/CodeBrix.WebcamV2.Audio.csproj" />
+</Solution>
