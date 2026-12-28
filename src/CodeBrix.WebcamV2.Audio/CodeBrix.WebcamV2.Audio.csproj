@@ -68,7 +68,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="CodeBrix.Audio.Core.MitLicenseForever" Version="1.0.340.1438" />
+    <PackageReference Include="CodeBrix.Audio.Core.MitLicenseForever" Version="1.0.361.211" />
     <ProjectReference Include="..\CodeBrix.WebcamV2\CodeBrix.WebcamV2.csproj" />
   </ItemGroup>
 
