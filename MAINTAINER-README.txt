@@ -34,7 +34,7 @@ REPOSITORY LAYOUT
         Internal/Windows/     Media Foundation, called through COM method tables
         Internal/Darwin/      AVFoundation
     src/CodeBrix.WebcamV2.Audio/      the camera's microphone, over CodeBrix.Audio
-    src/CodeBrix.WebcamV2.Android/    Camera2; with its own global.json
+    src/CodeBrix.WebcamV2.Android/    Camera2; targets net11.0-android37.1
     tests/                            one test project per net10.0 package
     CodeBrix.WebcamV2.slnx            Solution Items: .gitignore, AGENT-README.txt,
                                       EXTRAS-README.txt, global.json,
@@ -42,7 +42,8 @@ REPOSITORY LAYOUT
                                       MAINTAINER-README.txt, README-INDEX.txt,
                                       README.md, THIRD-PARTY-NOTICES.txt
     global.json                       selects the Microsoft.Testing.Platform test
-                                      runner and the .NET 10 SDK
+                                      runner; pins no SDK, because the Android
+                                      project needs a newer one than .NET 10
 
 
 BUILDING
@@ -52,12 +53,10 @@ BUILDING
 The build must be free of warnings. GenerateDocumentationFile is on, so CS1591 is
 fixed by writing the doc comment, never with NoWarn.
 
-The Android project is not in the solution, because it needs the .NET 11 SDK with
-the android workload while the root global.json selects .NET 10. Build it from its
-own folder, whose global.json leaves the SDK open:
-
-    cd src/CodeBrix.WebcamV2.Android
-    dotnet build --configuration Release
+One build of the solution produces all three packages. The Android project targets
+net11.0-android37.1, so the build needs the .NET 11 SDK with the android workload,
+an Android SDK and a JDK 21; the same SDK builds the net10.0 projects. Never pin
+the .NET 10 SDK in global.json: the Android project could not be built any more.
 
 
 TESTING
@@ -91,11 +90,11 @@ Every build writes the packages. Versions come from the date-stamped block in ea
 csproj. A package contains the assembly, its XML documentation, the icon,
 README.md, its AGENT-README.txt and THIRD-PARTY-NOTICES.txt.
 
-All packages of this repository are published together, from one build session.
-The Android package uses the internals of the main one and therefore depends on
-exactly the version it was built with (target PinWebcamV2ToExactVersion in its
-csproj): publish the CodeBrix.WebcamV2 package that its build produced. Jeremy
-publishes.
+All packages of this repository are published together, from one build of the
+solution. The Android package uses the internals of the main one and therefore
+depends on exactly the version it was built with (target PinWebcamV2ToExactVersion
+in its csproj). Before publishing, check that the version it asks for is the
+version of the CodeBrix.WebcamV2 package beside it. Jeremy publishes.
 
 
 CODING CONVENTIONS

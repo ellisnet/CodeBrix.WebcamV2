@@ -16,5 +16,6 @@
     <Project Path="tests/CodeBrix.WebcamV2.Audio.Tests/CodeBrix.WebcamV2.Audio.Tests.csproj" />
   </Folder>
   <Project Path="src/CodeBrix.WebcamV2/CodeBrix.WebcamV2.csproj" />
+  <Project Path="src/CodeBrix.WebcamV2.Android/CodeBrix.WebcamV2.Android.csproj" />
   <Project Path="src/CodeBrix.WebcamV2.Audio/CodeBrix.WebcamV2.Audio.csproj" />
 </Solution>
